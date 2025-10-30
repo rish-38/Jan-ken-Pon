@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Gluten:wght@100..900&family=Pangolin&family=Yusei+Magic&display=swap');
+
+body {
+    background: url(./assets/grid.webp);
+    background-position: center;
+    background-size: contain;
+    font-family: "Pangolin", cursive;
+    font-size: 1.5em;
+    color: blue;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+
+    font-family: "Yusei Magic", sans-serif;
+    text-shadow: blue 6px 6px;
+    /* text-shadow: rgb(55, 53, 53) -10px -10px; */
+    /* -webkit-text-stroke: blue 2px; */
+    font-weight: 900;
+    font-size: 3.5em;
+    color: rgb(169, 188, 230);
+}
+
+.sub {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 25em;
+    /* justify-content:space-between; */
+}
+.upper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 15em;
+    /* justify-content:space-between; */
+}
+
+.upper img {
+    width: 400px;
+}
+
+.left-animate {
+    animation: shake-left 2.2s linear 0s 1 normal none;
+}
+
+.right-animate {
+    animation: shake-right 2.2s linear 0s 1 normal none;
+}
+
+.option,
+.result {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 15em;
+    padding-bottom: 20px;
+}
+
+/* .optionButton {
+    padding: 10px;
+    font-size: 0.8em;
+    
+} */
+
+
+.optionButton {
+    align-self: center;
+    background-color: #fff;
+    background-image: none;
+    background-position: 0 90%;
+    background-repeat: repeat no-repeat;
+    background-size: 4px 3px;
+    border-radius: 15px 225px 255px 15px 15px 255px 225px 15px;
+    border-style: solid;
+    border-width: 2px;
+    box-shadow: rgba(0, 0, 0, .2) 15px 28px 25px -18px;
+    box-sizing: border-box;
+    color: #413e3f;
+    cursor: pointer;
+    display: inline-block;
+    font-family: "Gluten", cursive;
+    font-optical-sizing: auto;
+    font-size: 1.2rem;
+    line-height: 23px;
+    outline: none;
+    padding: .75rem;
+    text-decoration: none;
+    transition: all 235ms ease-in-out;
+    border-bottom-left-radius: 15px 255px;
+    border-bottom-right-radius: 225px 15px;
+    border-top-left-radius: 255px 15px;
+    border-top-right-radius: 15px 225px;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+}
+
+.optionButton:hover {
+    box-shadow: rgba(0, 0, 0, .3) 2px 8px 8px -5px;
+    transform: translate3d(0, 2px, 0);
+}
+
+
+@keyframes shake-left {
+
+    0% {
+        transform: rotate(0deg);
+        transform-origin: 0% 50%;
+    }
+
+    10% {
+        transform: rotate(2deg);
+    }
+
+    20% {
+        transform: rotate(-4deg);
+    }
+
+    30% {
+        transform: rotate(4deg);
+    }
+
+    40% {
+        transform: rotate(-4deg);
+    }
+
+    50% {
+        transform: rotate(4deg);
+    }
+
+    60% {
+        transform: rotate(-4deg);
+    }
+
+    70% {
+        transform: rotate(4deg);
+    }
+
+    80% {
+        transform: rotate(-2deg);
+    }
+
+    90% {
+        transform: rotate(2deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+        transform-origin: 0% 50%;
+    }
+}
+
+@keyframes shake-right {
+			
+		0% {
+			transform:rotate(0deg);
+			transform-origin:100% 50%;
+		}
+		10% {
+			transform:rotate(2deg);
+		}
+		20% {
+			transform:rotate(-4deg);
+		}
+		30% {
+			transform:rotate(4deg);
+		}
+		40% {
+			transform:rotate(-4deg);
+		}
+		50% {
+			transform:rotate(4deg);
+		}
+		60% {
+			transform:rotate(-4deg);
+		}
+		70% {
+			transform:rotate(4deg);
+		}
+		80% {
+			transform:rotate(-2deg);
+		}
+		90% {
+			transform:rotate(2deg);
+		}
+		100% {
+			transform:rotate(0deg);
+			transform-origin:100% 50%;
+		}
+	}
