@@ -48,7 +48,7 @@ showResult = (playerChoice,computerChoice) =>{
 
     if (playerChoice === computerChoice){
         drawPoint.innerHTML = dpoint + 1;
-        console.log('draw');
+        // console.log('draw');
     }
     else if (playerChoice === 'PAPER' && computerChoice === 'STONE'){
         winPoint.innerHTML = wpoint + 1;
@@ -69,4 +69,5 @@ showResult = (playerChoice,computerChoice) =>{
         losePoint.innerHTML = lpoint + 1;
     }
     
+
 }
