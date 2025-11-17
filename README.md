@@ -1,1 +1,1 @@
-# Jan-ken-Pon
+# Jan-ken-pon
